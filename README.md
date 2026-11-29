@@ -70,4 +70,4 @@ Round Robin icin Zaman Dilimi (Quantum) giriniz: 4
 
 | Grup Üyesi | Sorumlu Olduğu Modüller |
 | :--- | :--- |
-| **Doruk Erdemir** | `calistir_fcfs`, `gantt_blok_ekle`, `sistemi_sifirla`, `main` & Karşılaştırma, `calistir_sjf`, `ortalamalari_hesapla`, `sonuclari_yazdir`, `main` & Karşılaştırma,`calistir_rr`, Test & Doğrulama, `main` & Karşılaştırma |
+| **Doruk Erdemir** | `calistir_fcfs`, `gantt_blok_ekle`, `sistemi_sifirla`, `main`, `calistir_sjf`, `ortalamalari_hesapla`, `sonuclari_yazdir`, `calistir_rr`, Test & Doğrulama & Karşılaştırma |
